@@ -1,5 +1,5 @@
 {
-  "current_topic_index": 20,
+  "current_topic_index": 21,
   "current_question_index": 3,
   "topic_progress": {
     "hukuk_felsefesi_ve_sosyolojisi.json": 4,
@@ -30,6 +30,7 @@
     "657_sayili_devlet_memurlari_kanunu.json": 1,
     "6698_sayili_kisisel_verilerin_korunmasi_kanunu.json": 3,
     "aile_hukuku.json": 10,
-    "baslangic_hukumleri_ve_kisiler_hukuku.json": 14
+    "baslangic_hukumleri_ve_kisiler_hukuku.json": 14,
+    "baslangic_hukumleri_ve_ticari_isletme_hukuku.json": 8
   }
 }
