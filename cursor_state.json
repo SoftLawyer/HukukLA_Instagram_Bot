@@ -1,5 +1,5 @@
 {
-  "current_topic_index": 34,
+  "current_topic_index": 48,
   "current_question_index": 3,
   "topic_progress": {
     "hukuk_felsefesi_ve_sosyolojisi.json": 4,
@@ -19,14 +19,14 @@
     "5237_sayili_turk_ceza_kanunu_ozel_hukumler.json": 13,
     "5271_sayili_ceza_muhakemesi_kanunu.json": 8,
     "5326_sayili_kabahatler_kanunu.json": 2,
-    "5510_sayili_sosyal_sigortalar_ve_genel_saglik_sigortasi_kanunu.json": 2,
-    "5718_sayili_milletler_arasi_ozel_hukuk_ve_usul_hukuku_hakkinda_kanun.json": 17,
-    "5901_sayili_turk_vatandasligi_kanunu.json": 5,
-    "5941_sayili_cek_kanunu.json": 2,
-    "6098_sayili_turk_borclar_kanunu_genel_hukumler.json": 9,
-    "6098_sayili_turk_borclar_kanunu_ozel_hukumler.json": 68,
-    "6100_sayili_hukuk_muhakemeleri_kanunu.json": 7,
-    "6356_sayili_sendikalar_ve_toplu_is_sozlesmeleri_kanunu.json": 34,
+    "5510_sayili_sosyal_sigortalar_ve_genel_saglik_sigortasi_kanunu.json": 4,
+    "5718_sayili_milletler_arasi_ozel_hukuk_ve_usul_hukuku_hakkinda_kanun.json": 41,
+    "5901_sayili_turk_vatandasligi_kanunu.json": 6,
+    "5941_sayili_cek_kanunu.json": 3,
+    "6098_sayili_turk_borclar_kanunu_genel_hukumler.json": 19,
+    "6098_sayili_turk_borclar_kanunu_ozel_hukumler.json": 80,
+    "6100_sayili_hukuk_muhakemeleri_kanunu.json": 8,
+    "6356_sayili_sendikalar_ve_toplu_is_sozlesmeleri_kanunu.json": 75,
     "657_sayili_devlet_memurlari_kanunu.json": 1,
     "6698_sayili_kisisel_verilerin_korunmasi_kanunu.json": 3,
     "aile_hukuku.json": 10,
@@ -38,6 +38,13 @@
     "492_sayili_harclar_kanunu.json": 1,
     "5216_sayili_buyuksehir_belediyesi_kanunu.json": 1,
     "5302_sayili_il_ozel_idaresi_kanunu.json": 1,
-    "5393_sayili_belediye_kanunu.json": 1
-  }
+    "5393_sayili_belediye_kanunu.json": 1,
+    "5442_sayili_il_idaresi_kanunu.json": 3,
+    "5520_sayili_kurumlar_vergisi_kanunu.json": 1,
+    "6183_sayili_amme_alacaklarinin_tahsili_hakkinda_kanun.json": 1,
+    "6216_sayili_anayasa_mahkemesinin_kurulusu_ve_yargilama_usulleri_hakkinda_kanun.json": 41,
+    "634_sayili_kat_mulkiyeti_kanunu.json": 7,
+    "6458_sayili_yabancilar_ve_uluslararasi_koruma_kanunu.json": 5
+  },
+  "vaka_index": 14
 }
